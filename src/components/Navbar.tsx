@@ -121,7 +121,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={(e) => handleClick(e, link.href)}
-              className="text-xs font-medium tracking-[0.1em] uppercase text-foreground hover:text-accent transition-colors"
+              className="text-xs font-medium text-foreground hover:text-accent transition-colors"
             >
               {link.label}
             </a>
@@ -134,7 +134,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={(e) => handleClick(e, "#contact")}
-              className="text-xs font-medium tracking-[0.1em] uppercase px-5 py-2.5 border border-accent/30 rounded-full text-accent hover:bg-accent hover:text-background transition-all"
+              className="text-xs font-medium px-5 py-2.5 border border-accent/30 rounded-full text-accent hover:bg-accent hover:text-background transition-all"
             >
               Start a project
             </a>
@@ -170,7 +170,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={(e) => handleClick(e, link.href)}
-              className="block text-sm font-medium tracking-[0.05em] uppercase text-foreground hover:text-accent transition-colors py-2"
+              className="block text-sm font-medium text-foreground hover:text-accent transition-colors py-2"
             >
               {link.label}
             </a>
@@ -178,7 +178,7 @@ export default function Navbar() {
           <a
             href="#contact"
             onClick={(e) => handleClick(e, "#contact")}
-            className="block text-sm font-medium tracking-[0.05em] uppercase text-accent pt-4 border-t border-foreground/6"
+            className="block text-sm font-medium text-accent pt-4 border-t border-foreground/6"
           >
             Start a project
           </a>

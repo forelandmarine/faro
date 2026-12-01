@@ -80,7 +80,7 @@ export const birdhamCarpentryStudy: StudyDoc = {
         {
           kind: "prose",
           paragraphs: [
-            "The whole thing was built in a single day. The commit history runs from 11:25 to 22:53 on 22 July 2026, fifty-seven commits, and it covers the naming, the mark, the website, the estimating engine, the quote and invoice PDFs, the payments and the operations backend. That is not a claim about heroics. It is a claim about what a small studio can do when the decisions are made in the right order and there is nobody to hand work between.",
+            "The whole thing was built in a single day. The commit history runs from 11:25 to 22:53 on 22 July 2026, fifty-seven commits, and it covers the naming, the mark, the website, the estimating engine, the quote and invoice PDFs, the payments and the operations backend. It was possible because the decisions were taken in order and the work did not pass between people.",
           ],
         },
         {
@@ -156,7 +156,7 @@ export const birdhamCarpentryStudy: StudyDoc = {
           paragraphs: [
             "The firm was not called Birdham first. It opened as Halnaker Construction, named after the village and its windmill on the Downs north of Chichester, and it traded under a complete identity: a latticed windmill mark, a Spectral wordmark, and the sub-line Oak Carpentry & Building. The site, the quote flow and the operations backend were all built under that name.",
             "Two things were wrong with it, and they were connected. The sub-line led with oak, which narrowed the firm to one material at exactly the moment the offer was being widened to restoration and general building. And Halnaker sits inland, on the wrong side of the catchment from the harbour villages where much of the work is.",
-            "The rename fixed both. Birdham is a village on Chichester Harbour whose name derives from the Old English for settlement of the birds, so it gave the firm a name rooted in the right part of the catchment and, directly, its mark. A name that produces its own symbol without a second creative step is worth more than a cleverer one that does not.",
+            "The rename fixed both. Birdham is a village in the heart of Chichester Harbour whose name derives from the Old English for settlement of the birds, so it gave the firm a name rooted in the right part of the catchment and, directly, its mark.",
           ],
         },
         {
@@ -294,7 +294,7 @@ export const birdhamCarpentryStudy: StudyDoc = {
         {
           kind: "prose",
           paragraphs: [
-            "The lockup sets BIRDHAM in Spectral capitals at a 0.2em letter-space, with Carpentry & building beneath it in Hanken Grotesk at 0.33em. The sub-line's tracking is not a stylistic pick: it is set so that the second line spans exactly the width of the first, which aligns both lines on each edge and gives the lockup a flush left and right margin. Change the words in the sub-line and the tracking has to be reset.",
+            "The lockup sets BIRDHAM in Spectral capitals at a 0.2em letter-space, with Carpentry & building beneath it in Hanken Grotesk at 0.33em. The sub-line's tracking is set so that the second line spans exactly the width of the first, which aligns both lines on each edge and gives the lockup a flush left and right margin. Change the words in the sub-line and the tracking has to be reset.",
           ],
         },
         {
@@ -565,7 +565,7 @@ export const birdhamCarpentryStudy: StudyDoc = {
           kind: "prose",
           paragraphs: [
             "The public site is the smaller half of the build. Behind the same domain sits a role-gated admin where enquiries convert to clients, quotes convert to jobs, jobs carry stages and calendar bookings, and invoices track payments as they land. The firm runs from it rather than from a spreadsheet and a shoebox.",
-            "Quote and invoice PDFs are rendered server-side from the same React components as the on-screen versions. That is the detail that keeps the documents honest: there is no separate PDF template to fall out of step with the site, because there is only one description of what a quote looks like.",
+            "Quote and invoice PDFs are rendered server-side from the same React components as the on-screen versions. There is no separate PDF template, so the documents cannot fall out of step with the site.",
           ],
         },
         {

@@ -6,11 +6,11 @@ import { LegalDoc, LegalSection } from "@/components/LegalDoc";
 const UPDATED = "August 2026";
 
 export const metadata: Metadata = {
-  title: "Terms · Faro Creative",
+  title: "Terms | Faro Creative",
   description:
     "The terms for using the Faro Creative website: what the site is, how the content may be used, and the limits of what it promises.",
   openGraph: {
-    title: "Terms · Faro Creative",
+    title: "Terms | Faro Creative",
     description: "The terms for using the Faro Creative website.",
     url: "/terms",
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <PageShell>
-      <LegalDoc title="Terms" eyebrow="Legal" updated={UPDATED}>
+      <LegalDoc title="Terms" updated={UPDATED}>
         <p>
           These terms cover the use of this website. They are not the contract
           for a design or development project. Any work Faro takes on is governed
@@ -48,7 +48,7 @@ export default function TermsPage() {
             You are welcome to read the site, share links to it, and get in
             touch. Please do not use it to break the law, to disrupt the service
             for others, or to attempt to gain access to systems or data you are
-            not entitled to. That is the whole of it.
+            not entitled to.
           </p>
         </LegalSection>
 

@@ -110,7 +110,7 @@ export function StudyNav({
         <button
           type="button"
           onClick={toTop}
-          className="fixed bottom-6 right-6 z-40 text-[10px] tracking-[0.14em] uppercase text-foreground/60 hover:text-accent bg-background/85 backdrop-blur-sm border border-foreground/15 hover:border-accent/50 rounded-full px-4 py-2.5 transition-colors print-hide"
+          className="fixed bottom-6 right-6 z-40 text-xs text-foreground/60 hover:text-accent bg-background/85 backdrop-blur-sm border border-foreground/15 hover:border-accent/50 rounded-full px-4 py-2.5 transition-colors print-hide"
         >
           Top
         </button>

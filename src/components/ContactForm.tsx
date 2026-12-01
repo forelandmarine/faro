@@ -34,13 +34,13 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
       <div className="py-8">
         <p className="text-foreground text-2xl font-semibold">Sent.</p>
         <p className="text-foreground/70 text-base mt-3">
-          We&apos;ll be in touch shortly.
+          Thank you. We will reply within two working days.
         </p>
         <button
           onClick={() => setStatus("idle")}
-          className="mt-8 text-accent text-sm tracking-wider uppercase hover:text-accent-light transition-colors"
+          className="mt-8 text-accent text-sm hover:text-accent-light transition-colors"
         >
-          Write another &rarr;
+          Send another message
         </button>
       </div>
     );
@@ -85,13 +85,13 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="bg-accent text-white px-8 py-3 rounded-full text-sm font-semibold tracking-wider uppercase hover:bg-accent-light transition-colors disabled:opacity-40"
+          className="bg-accent text-white px-8 py-3 rounded-full text-sm font-semibold hover:bg-accent-light transition-colors disabled:opacity-40"
         >
           {status === "sending" ? "Sending..." : "Send message"}
         </button>
         {status === "error" && (
           <p className="text-red-500 text-sm mt-3">
-            Something went wrong. Try again or email us directly.
+            The message could not be sent. Please try again, or email hello@faro.is.
           </p>
         )}
       </div>
@@ -108,7 +108,7 @@ function Field({
 }) {
   return (
     <div>
-      <label className="text-foreground/70 text-xs tracking-wider uppercase block mb-2">
+      <label className="text-foreground/70 text-xs block mb-2">
         {label}
       </label>
       {children}

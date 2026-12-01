@@ -18,7 +18,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const s = getService(slug);
   if (!s) return {};
-  const title = `${s.name} · Faro Creative`;
+  const title = `${s.name} | Faro Creative`;
   return {
     title,
     description: s.tagline,
@@ -103,13 +103,12 @@ export default async function ServicePage({
       <article className="max-w-4xl mx-auto px-6 md:px-10 py-20 md:py-28">
         <Link
           href="/services"
-          className="text-foreground/60 hover:text-foreground text-xs tracking-wider uppercase"
+          className="text-foreground/60 hover:text-foreground text-xs"
         >
-          &larr; All services
+          All services
         </Link>
 
         <header className="mt-10 mb-16">
-          <p className="type-eyebrow mb-6">Service</p>
           <h1 className="type-display text-[clamp(2.4rem,6vw,5rem)] leading-[0.95] mb-6">
             {s.name}
           </h1>
@@ -139,12 +138,8 @@ export default async function ServicePage({
         </Block>
 
         <Block title={`Who is Faro for in ${s.shortName.toLowerCase()}?`}>
-          <p className="mb-4">
-            <strong className="text-foreground">For:</strong> {s.forWhom}
-          </p>
-          <p>
-            <strong className="text-foreground">Not for:</strong> {s.notForWhom}
-          </p>
+          <p className="mb-4">{s.forWhom}</p>
+          <p>{s.notForWhom}</p>
         </Block>
 
         {relatedStudies.length > 0 && (
@@ -162,7 +157,6 @@ export default async function ServicePage({
                     <span className="text-foreground/60 text-sm">
                       {cs.category}
                     </span>
-                    <span className="text-accent text-xs ml-auto">&#8599;</span>
                   </Link>
                 </li>
               ))}
@@ -172,14 +166,14 @@ export default async function ServicePage({
 
         <div className="mt-24 pt-12 border-t border-foreground/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <p className="text-foreground/70 max-w-md">
-            Faro takes one {s.shortName.toLowerCase()} project per quarter.
-            Briefs welcome, even rough ones.
+            Faro takes one {s.shortName.toLowerCase()} project per quarter. A
+            full brief or an early idea are equally welcome.
           </p>
           <Link
             href="/contact"
-            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold tracking-wider uppercase hover:bg-accent-light transition-colors whitespace-nowrap"
+            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-accent-light transition-colors whitespace-nowrap"
           >
-            Talk to Faro
+            Get in touch
           </Link>
         </div>
       </article>

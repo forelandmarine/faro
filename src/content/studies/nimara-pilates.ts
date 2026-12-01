@@ -119,8 +119,8 @@ export const nimaraPilatesStudy: StudyDoc = {
           kind: "prose",
           paragraphs: [
             "The studio was not called Nimara first, and the record of that is unusually clear. The site was built and shipped in full under the name Re:Connect Pilates, renamed five days later to BE:LiVE, and renamed again two days after that to Nimara. Three names in eight days, with a complete website rebuilt around each one.",
-            "The first two share a fault that the audit had already flagged. Both are constructions rather than words, both use internal punctuation as a device, and both describe a benefit. A studio called Re:Connect is telling you what it will do for you, which is the register of a wellness advert. Nimara does not mean anything, which is the point: it can be given a meaning rather than arriving with one, and it holds a Roman capital setting where a colon cannot.",
-            "The macron came later still. NIMĀRA rather than NIMARA gives the eye a reason to slow down on a word it does not recognise, and it fixes the stress on the second syllable. It is the smallest decision in the identity and one of the few that is genuinely non-negotiable.",
+            "The first two share a fault that the audit had already flagged. Both are constructions rather than words, both use internal punctuation as a device, and both describe a benefit. A studio called Re:Connect is telling you what it will do for you, which is the register of a wellness advert. Nimara has no existing meaning, so the brand can give it one, and it holds a Roman capital setting where a colon cannot.",
+            "The macron came later still. NIMĀRA rather than NIMARA gives the eye a reason to slow down on a word it does not recognise, and it fixes the stress on the second syllable. It is used in every setting of the name.",
           ],
         },
         {
@@ -630,7 +630,7 @@ export const nimaraPilatesStudy: StudyDoc = {
         {
           kind: "prose",
           paragraphs: [
-            "The vertical rhythm follows from the body setting: 16 pixels at a line height of 1.7 gives a unit of 27.2 pixels, and every paragraph, heading, image and section margin is a multiple of it. This is the discipline that produces the sense that a layout breathes, without anyone quite being able to say why.",
+            "The vertical rhythm follows from the body setting: 16 pixels at a line height of 1.7 gives a unit of 27.2 pixels, and every paragraph, heading, image and section margin is a multiple of it.",
           ],
         },
       ],

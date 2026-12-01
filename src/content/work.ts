@@ -39,13 +39,13 @@ export const CASE_STUDIES: CaseStudy[] = [
     tagline:
       "Independent superyacht consultancy site, written and designed for owners and captains first.",
     brief:
-      "Foreland Marine is an independent consultancy that runs refit projects and acts as owner's representative on new builds. The site needed to read like a colleague rather than a brochure, and to say enough about the work to earn a meeting without giving away the playbook.",
+      "Foreland Marine is an independent consultancy that runs refit projects and acts as owner's representative on new builds. The site needed to read as a colleague would write rather than as a brochure, and to say enough about the work to secure a meeting without setting out the whole method.",
     problem:
-      "Yacht consultancies tend to look identical online, with dark backgrounds, drone footage and stock superlatives. Foreland's edge is editorial: clear thinking, plainly written. The site had to look and read the way the consultancy actually works.",
+      "Yacht consultancies tend to look much alike online, with dark backgrounds, drone footage and superlatives. Foreland's strength is clear thinking, plainly written, and the site had to look and read the way the consultancy works.",
     approach: [
-      "Stripped the homepage back to one paragraph and a single contact line, with no carousel and no buzzwords.",
+      "Reduced the homepage to one paragraph and a single contact line, with no carousel.",
       "Wrote the service pages in the cadence of a private memo rather than a sales deck, with plain language, real numbers and named clients where permitted.",
-      "Built custom in Next.js with no marketing pixels, and typography set in Nunito Sans at a light display weight.",
+      "Built in Next.js with no marketing pixels, and set the typography in Nunito Sans at a light display weight.",
       "Built the editorial system that later became the foundation for The First Owner's Reference.",
     ],
     outcomes: [
@@ -68,11 +68,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     tagline:
       "Brand identity, site and print for a reformer pilates studio in Santa Catalina, Palma de Mallorca.",
     brief:
-      "Nimāra is a reformer pilates studio in Santa Catalina, which opened on 11 September 2026. The work ran from the name and the identity through to the site, the print artwork and the launch assets. It needed to feel calm and considered, and to hold a premium register without slipping into wellness cliché.",
+      "Nimāra is a reformer pilates studio in Santa Catalina, which opened on 11 September 2026. The work ran from the name and the identity through to the site, the print artwork and the launch assets. It needed to feel calm and considered, and to sit at the upper end of the market without relying on the usual wellness imagery.",
     problem:
-      "Most pilates studios look the same online: terracotta palettes and stock photography of women in athleisure on hardwood floors. Nimāra needed to read as a brand that could credibly stand alongside hospitality and beauty houses rather than only other studios.",
+      "Many pilates studios look alike online, with terracotta palettes and stock photography. Nimāra needed to stand comfortably alongside hospitality and beauty brands, not only other studios.",
     approach: [
-      "Audited more than forty studios across three cities before drawing anything, to establish which decisions would make the brand invisible.",
+      "Reviewed more than forty studios across three cities before any design work, to identify the conventions the brand should avoid.",
       "Defined the typographic system before any layout work, so the brand reads first as letterforms and second as imagery.",
       "Directed photography towards editorial stillness rather than fitness energy.",
       "Structured the site to scale from one studio to three without a rebuild.",
@@ -101,7 +101,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     brief:
       "This is an editorial publication rather than a marketing site. The reader is a first-time superyacht owner treating the purchase as a private decision, and the site had to support long reading, citation and a print-quality edition in equal measure.",
     problem:
-      "Existing yachting media is written for the trade rather than the owner; the tone is breathless and the structure is that of an auction catalogue. A first-time buyer reading the press would learn little and trust less. The Reference was conceived to fill that gap.",
+      "Most yachting media is written for the trade rather than the owner, and much of it reads like a sales catalogue. A first-time buyer can learn little from it about the decisions ahead. The Reference was conceived for that reader.",
     approach: [
       "Built the information architecture editorially, around chapters, glossary, calculators and search, with each chapter standing alone as a piece of writing.",
       "Tuned the typography for long reading on screen and on paper: a single column, a generous measure and proper footnotes.",
@@ -110,7 +110,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Prepared an internationalisation plan covering French, Spanish, German, Italian, Chinese and Russian editions.",
     ],
     outcomes: [
-      "Lays the foundation for a yearly editorial flagship under the Foreland Marine umbrella.",
+      "Establishes an annual publication under Foreland Marine.",
       "Pre-launch interest from owners and brokers as a reference document.",
       "The architecture produces a print-ready PDF and the public web edition from one source, without dual maintenance.",
     ],
@@ -133,11 +133,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     vertical: "craft",
     image: "/portfolio/birdham.png",
     tagline:
-      "Name, brand, website and a complete quoting and payments system for a new carpentry and building firm on Chichester Harbour.",
+      "Name, brand, website and a complete quoting and payments system for a new carpentry and building firm in the heart of Chichester Harbour.",
     brief:
       "Birdham Carpentry & Building is a new firm working across Chichester and the South Downs: listed and period building restoration, fine joinery, bespoke kitchens and general building. The commission covered everything a new trade business needs to open its doors: a name, a mark, a website, and the system behind it that runs quotes, jobs and invoices.",
     problem:
-      "Trade websites are either a phone number on a template or a lead portal that sells the same enquiry to three other builders. In a catchment full of listed and period property, nobody presents craft properly and nobody quotes online. The brief was to look like the most careful firm in the county from the first day of trading.",
+      "Most local trade websites are either a template with a phone number or a lead portal that passes the same enquiry to several builders. In an area with a great deal of listed and period property, few firms present their joinery well and none offered online quotes. The brief was for the firm to present itself with care from its first day of trading.",
     approach: [
       "Named the firm after its harbour village and drew the gull mark from the founder's own sketch, as one solid shape that embroiders cleanly and holds at favicon size.",
       "Set the identity in Spectral with a palette drawn from heritage paint colours, avoiding the trade's usual green and gold.",

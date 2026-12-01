@@ -66,7 +66,7 @@ export function Timeline({
         <dl className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-4 border-t border-foreground/10 pt-6">
           {summary.map((m) => (
             <div key={m.label}>
-              <dt className="text-[10px] tracking-[0.14em] uppercase text-foreground/50">
+              <dt className="text-xs text-foreground/55">
                 {m.label}
               </dt>
               <dd className="text-sm font-semibold mt-1 font-mono">{m.value}</dd>
@@ -138,7 +138,7 @@ export function RejectedSheet({
                 {p.carries.map((c) => (
                   <span
                     key={c}
-                    className="text-[10px] tracking-wide uppercase border border-foreground/20 text-foreground/55 rounded-full px-2 py-0.5"
+                    className="text-[10px] border border-foreground/20 text-foreground/55 rounded-full px-2 py-0.5"
                   >
                     {c}
                   </span>

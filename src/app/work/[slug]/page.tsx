@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const cs = getCaseStudy(slug);
   if (!cs) return {};
-  const title = `${cs.name} · Faro Creative`;
+  const title = `${cs.name} | Faro Creative`;
   return {
     title,
     description: cs.tagline,
@@ -101,13 +101,12 @@ export default async function CaseStudyPage({
       <article className="max-w-4xl mx-auto px-6 md:px-10 py-20 md:py-28">
         <Link
           href="/work"
-          className="text-foreground/60 hover:text-foreground text-xs tracking-wider uppercase"
+          className="text-foreground/60 hover:text-foreground text-xs"
         >
-          &larr; All work
+          All work
         </Link>
 
         <header className="mt-10 mb-16">
-          <p className="type-eyebrow mb-6">{cs.category}</p>
           <h1 className="type-display text-[clamp(2.4rem,6vw,5rem)] leading-[0.95] mb-6">
             {cs.name}
           </h1>
@@ -124,7 +123,6 @@ export default async function CaseStudyPage({
               className="text-accent hover:text-accent-light"
             >
               Visit {cs.url.replace(/^https?:\/\//, "")}
-              <span className="inline-block ml-1">&#8599;</span>
             </a>
           </div>
         </header>
@@ -143,49 +141,41 @@ export default async function CaseStudyPage({
           <p>{cs.brief}</p>
         </Section>
 
-        <Section title="The problem">
+        <Section title="The situation">
           <p>{cs.problem}</p>
         </Section>
 
-        <Section title="The approach">
-          <ul className="space-y-4">
+        <Section title="What we did">
+          <div className="space-y-4">
             {cs.approach.map((a, i) => (
-              <li key={i} className="flex gap-4">
-                <span className="text-accent font-mono text-sm pt-1 w-6 flex-shrink-0">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span>{a}</span>
-              </li>
+              <p key={i}>{a}</p>
             ))}
-          </ul>
+          </div>
         </Section>
 
         {study && <IdentityStrip study={study} slug={cs.slug} name={cs.name} />}
 
-        <Section title="Outcomes">
-          <ul className="space-y-3">
+        <Section title="Results">
+          <div className="space-y-4">
             {cs.outcomes.map((o, i) => (
-              <li key={i} className="flex gap-4">
-                <span className="text-accent flex-shrink-0">&bull;</span>
-                <span>{o}</span>
-              </li>
+              <p key={i}>{o}</p>
             ))}
-          </ul>
+          </div>
         </Section>
 
-        <Section title="Stack" wide>
+        <Section title="Technology">
           <StackFlow stack={cs.stack} />
         </Section>
 
         <div className="mt-24 pt-12 border-t border-foreground/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <p className="text-foreground/70">
-            Working on something in this space?
+            If you have a similar project in mind, we would be glad to hear about it.
           </p>
           <Link
             href="/contact"
-            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold tracking-wider uppercase hover:bg-accent-light transition-colors"
+            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-accent-light transition-colors"
           >
-            Talk to Faro
+            Get in touch
           </Link>
         </div>
       </article>
@@ -204,7 +194,7 @@ function Section({
 }) {
   return (
     <section className="mb-16">
-      <h2 className="type-eyebrow mb-6">{title}</h2>
+      <h2 className="type-heading-lg text-xl md:text-2xl text-foreground mb-5">{title}</h2>
       <div
         className={`text-foreground/85 text-base md:text-lg leading-relaxed ${
           wide ? "" : "max-w-2xl"
@@ -232,7 +222,7 @@ function IdentityStrip({
   const mark = study.glance.mark;
   return (
     <section className="mb-16">
-      <h2 className="type-eyebrow mb-6">The identity</h2>
+      <h2 className="type-heading-lg text-xl md:text-2xl text-foreground mb-5">The identity</h2>
 
       {study.fontsHref && (
         <link rel="stylesheet" href={study.fontsHref} precedence="default" />
@@ -312,32 +302,16 @@ function IdentityStrip({
             Design and build notes
           </span>
           <span className="block text-sm text-foreground/65 mt-1 leading-snug">
-            The full briefing: mark construction and clear space, measured
-            colour and type, layout, motion and architecture.
+            Mark construction and clear space, measured colour and type,
+            layout, motion and site architecture.
           </span>
         </span>
-        <svg
-          width="28"
-          height="10"
-          viewBox="0 0 28 10"
-          fill="none"
-          aria-hidden
-          className="text-accent shrink-0 group-hover:translate-x-1 transition-transform"
-        >
-          <path
-            d="M0 5h24M21 1.5L24.5 5 21 8.5"
-            stroke="currentColor"
-            strokeWidth="1.2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
       </Link>
     </section>
   );
 }
 
-/* ── Stack flow ────────────────────────────────────────────────────── */
+/* ── Stack ─────────────────────────────────────────────────────────── */
 
 const STACK_ROLES: Record<string, string> = {
   "Next.js": "Framework",
@@ -354,35 +328,13 @@ const STACK_ROLES: Record<string, string> = {
 
 function StackFlow({ stack }: { stack: string[] }) {
   return (
-    <div className="flex flex-wrap items-stretch gap-y-4">
-      {stack.map((s, i) => (
-        <div key={s} className="flex items-center">
-          {i > 0 && (
-            <svg
-              width="28"
-              height="10"
-              viewBox="0 0 28 10"
-              fill="none"
-              aria-hidden
-              className="mx-2 text-accent shrink-0"
-            >
-              <path
-                d="M0 5h24M21 1.5L24.5 5 21 8.5"
-                stroke="currentColor"
-                strokeWidth="1.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          )}
-          <div className="border border-foreground/15 rounded-md px-4 py-2.5 bg-white/40">
-            <p className="text-[10px] tracking-[0.12em] uppercase text-foreground/50 leading-none">
-              {STACK_ROLES[s] ?? "Tooling"}
-            </p>
-            <p className="text-sm font-semibold mt-1 leading-none">{s}</p>
-          </div>
+    <dl className="max-w-2xl divide-y divide-foreground/10 border-y border-foreground/10">
+      {stack.map((s) => (
+        <div key={s} className="flex items-baseline justify-between gap-6 py-2.5">
+          <dt className="text-base font-semibold">{s}</dt>
+          <dd className="text-sm text-foreground/60">{STACK_ROLES[s] ?? "Tooling"}</dd>
         </div>
       ))}
-    </div>
+    </dl>
   );
 }

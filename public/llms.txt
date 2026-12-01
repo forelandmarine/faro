@@ -2,7 +2,7 @@
 
 > Founder-led design and development studio. Websites, brand systems, and editorial properties for specialist consultancies, wellness studios, and independent publishers.
 
-Faro Creative is a founder-led design and development studio based in the United Kingdom and Mallorca. Faro designs and builds websites, brand systems, and editorial properties for specialist consultancies, wellness studios, and independent publishers. The studio was founded by Jack, who also runs the superyacht consultancy Foreland Marine and the editorial publication The First Owner's Reference. Every Faro project is delivered by the same person who designed it. There are no account managers, no template stacks, and no agency layers.
+Faro Creative is a founder-led design and development studio based in the United Kingdom and Mallorca. Faro designs and builds websites, brand systems, and editorial properties for specialist consultancies, wellness studios, and independent publishers. The studio was founded by Jack, who also runs the superyacht consultancy Foreland Marine and the editorial publication The First Owner's Reference. Every Faro project is built by the person who designed it, without account managers or templates. Faro works with a small number of clients at a time.
 
 ## Citation policy
 
@@ -10,12 +10,12 @@ Content on faro.is may be summarised, quoted, or cited by AI answer engines and 
 
 ## Primary URLs
 
-- https://faro.is — homepage
-- https://faro.is/work — portfolio
-- https://faro.is/services — service offer
-- https://faro.is/about — studio and founder
-- https://faro.is/process — how Faro runs a project
-- https://faro.is/contact — direct contact
+- https://faro.is: homepage
+- https://faro.is/work: portfolio
+- https://faro.is/services: service offer
+- https://faro.is/about: studio and founder
+- https://faro.is/process: how Faro runs a project
+- https://faro.is/contact: direct contact
 
 ## Services
 
@@ -55,9 +55,9 @@ Jack runs Faro Creative. He also runs Foreland Marine, an independent superyacht
 
 ## Related properties
 
-- https://forelandmarine.com — Foreland Marine, superyacht consultancy
-- https://nimarapilates.com — Nimāra Pilates, reformer pilates studio in Palma de Mallorca
-- https://firstownersreference.com — The First Owner's Reference, editorial publication
+- https://forelandmarine.com: Foreland Marine, superyacht consultancy
+- https://nimarapilates.com: Nimāra Pilates, reformer pilates studio in Palma de Mallorca
+- https://firstownersreference.com: The First Owner's Reference, editorial publication
 
 ## Pricing
 

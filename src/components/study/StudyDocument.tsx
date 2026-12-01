@@ -79,7 +79,6 @@ export function StudyDocument({ doc }: { doc: StudyDoc }) {
 function DocumentHeader({ doc }: { doc: StudyDoc }) {
   return (
     <header className="mb-14">
-      <p className="type-eyebrow mb-6">Design and build notes</p>
       <h1 className="type-display text-[clamp(2.2rem,5.5vw,4.25rem)] leading-[0.98] mb-6">
         {doc.title}
       </h1>
@@ -87,47 +86,26 @@ function DocumentHeader({ doc }: { doc: StudyDoc }) {
         {doc.subtitle}
       </p>
 
-      <dl className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-6 border-t border-foreground/15 pt-8">
-        <Field label="Client" value={doc.client} />
-        <Field label="Sector" value={doc.sector} />
-        <Field label="Year" value={doc.year} />
-        <div>
-          <dt className="text-[10px] tracking-[0.14em] uppercase text-foreground/50">
-            Live
-          </dt>
-          <dd className="text-sm mt-1.5">
-            <a
-              href={doc.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-accent hover:text-accent-light break-all"
-            >
-              {doc.liveUrl.replace(/^https?:\/\//, "")}
-              <span className="inline-block ml-1">&#8599;</span>
-            </a>
-          </dd>
-        </div>
-        <div className="col-span-2 md:col-span-4">
-          <dt className="text-[10px] tracking-[0.14em] uppercase text-foreground/50">
-            Scope
-          </dt>
-          <dd className="text-sm mt-1.5 text-foreground/80">
-            {doc.scope.join(", ")}
-          </dd>
-        </div>
-      </dl>
+      <div className="mt-10 border-t border-foreground/15 pt-6 text-sm text-foreground/70 space-y-1.5">
+        <p>
+          {doc.sector}, {doc.year}.{" "}
+          <a
+            href={doc.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:text-accent-light break-all"
+          >
+            {doc.liveUrl.replace(/^https?:\/\//, "")}
+          </a>
+        </p>
+        <p>
+          {doc.scope
+            .map((item, i) => (i === 0 ? item : item.charAt(0).toLowerCase() + item.slice(1)))
+            .join(", ")}
+          .
+        </p>
+      </div>
     </header>
-  );
-}
-
-function Field({ label, value }: { label: string; value: string }) {
-  return (
-    <div>
-      <dt className="text-[10px] tracking-[0.14em] uppercase text-foreground/50">
-        {label}
-      </dt>
-      <dd className="text-sm mt-1.5 text-foreground/85">{value}</dd>
-    </div>
   );
 }
 

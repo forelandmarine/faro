@@ -205,7 +205,7 @@ export function ConstructionSheet({
 function SpecItem({ label, value, note }: Measure) {
   return (
     <div>
-      <dt className="text-[10px] tracking-[0.14em] uppercase text-foreground/50">
+      <dt className="text-xs text-foreground/55">
         {label}
       </dt>
       <dd className="text-sm font-semibold mt-1 font-mono">{value}</dd>

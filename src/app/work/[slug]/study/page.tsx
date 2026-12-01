@@ -21,7 +21,7 @@ export async function generateMetadata({
   const doc = getStudy(slug);
   const cs = getCaseStudy(slug);
   if (!doc || !cs) return {};
-  const title = `${doc.client}, design and build notes · Faro Creative`;
+  const title = `${doc.client}, design and build notes | Faro Creative`;
   return {
     title,
     description: doc.subtitle,
@@ -109,14 +109,14 @@ export default async function StudyPage({
         <div className="flex items-center justify-between gap-6 print-hide">
           <Link
             href={`/work/${cs.slug}`}
-            className="text-foreground/60 hover:text-foreground text-xs tracking-wider uppercase"
+            className="text-foreground/60 hover:text-foreground text-xs"
           >
-            &larr; {cs.name}
+            {cs.name}
           </Link>
           <a
             href={`/portfolio/study/${cs.slug}/faro-${cs.slug}-notes.pdf`}
             download
-            className="text-accent hover:text-accent-light text-xs tracking-wider uppercase border border-accent/30 hover:border-accent rounded-full px-4 py-2 transition-colors shrink-0"
+            className="text-accent hover:text-accent-light text-xs border border-accent/30 hover:border-accent rounded-full px-4 py-2 transition-colors shrink-0"
           >
             Download as PDF
           </a>
@@ -128,14 +128,14 @@ export default async function StudyPage({
 
         <div className="mt-24 pt-12 border-t border-foreground/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 print-hide">
           <p className="text-foreground/70 max-w-md">
-            This is how we work on every project. If it suits what you are
-            building, we should talk.
+            Every Faro project is documented to this standard. If you have a
+            project in mind, we would be glad to hear about it.
           </p>
           <Link
             href="/contact"
-            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold tracking-wider uppercase hover:bg-accent-light transition-colors shrink-0"
+            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-accent-light transition-colors shrink-0"
           >
-            Talk to Faro
+            Get in touch
           </Link>
         </div>
       </article>

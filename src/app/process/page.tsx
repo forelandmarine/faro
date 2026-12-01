@@ -3,11 +3,11 @@ import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
 
 export const metadata: Metadata = {
-  title: "Process · Faro Creative",
+  title: "Process | Faro Creative",
   description:
     "How Faro Creative runs a project, from kickoff to launch. Five steps: Listen, Design, Build, Launch, Grow.",
   openGraph: {
-    title: "Process · Faro Creative",
+    title: "Process | Faro Creative",
     description:
       "How Faro Creative runs a project, from kickoff to launch. Five steps: Listen, Design, Build, Launch, Grow.",
     url: "/process",
@@ -19,37 +19,37 @@ const STEPS = [
   {
     name: "Listen",
     duration: "Week one",
-    summary: "Before we draw anything, we learn everything.",
+    summary: "We start by agreeing what the site has to do.",
     detail:
-      "We start with a working session, in person or by video, that runs ninety minutes to two hours. The agenda is one question repeated in many forms: what is this site supposed to do that is hard to do without it? We come out of it with a one-page brief, a measurable success criterion, and a flat fee.",
+      "The first step is a working session, in person or by video, of ninety minutes to two hours. It turns on one question: what should this site do for the business that is difficult to do without it? The session produces a one-page brief, a measurable success criterion, and a flat fee.",
   },
   {
     name: "Design",
     duration: "Weeks two to four",
-    summary: "You see the real thing before we write a line of code.",
+    summary: "The design is agreed before any production code is written.",
     detail:
-      "Faro designs in a working file, not in PowerPoint. Typography, layout, photography direction, copy tone all settle before any production code is written. You see one strong direction, not three weak ones. Revisions are conversational: we change in the file, share, and discuss.",
+      "Faro designs in a working file rather than in slides. Typography, layout, photographic direction and the tone of the copy are settled before production code begins. We present one considered direction rather than several alternatives, and revisions are made in the file and discussed with you as they go.",
   },
   {
     name: "Build",
     duration: "Weeks four to eight",
-    summary: "Performance-first. Every interaction intentional.",
+    summary: "The site is built for speed and reliability.",
     detail:
-      "Front-end development happens on Next.js with TypeScript and Tailwind. We build to Lighthouse 95+ on every page, with hand-tuned animation and motion. There is no marketing pixel layer, no Google Tag Manager, no third-party scripts unless the project genuinely requires them.",
+      "Front-end development is in Next.js with TypeScript and Tailwind. Every page is built to a Lighthouse score of 95 or above, and animation is written for the project. Marketing pixels, Google Tag Manager and other third-party scripts are left out unless the project requires them.",
   },
   {
     name: "Launch",
     duration: "Week before launch",
-    summary: "Hosting, domain, analytics. Sorted.",
+    summary: "Hosting, domain and analytics are set up for you.",
     detail:
-      "Faro handles deployment to Vercel, custom domain configuration, transactional email setup, and analytics installation. Plausible or Fathom, never Google Analytics. We do a launch readiness review forty-eight hours before going live: sitemap, robots, schema, OG cards, redirects.",
+      "Faro handles deployment to Vercel, the domain, transactional email and analytics, which use Plausible or Fathom rather than Google Analytics. Forty-eight hours before launch we review the sitemap, robots file, structured data, preview cards and redirects.",
   },
   {
     name: "Grow",
     duration: "After launch",
-    summary: "The site is live. The relationship is not over.",
+    summary: "Work continues after launch.",
     detail:
-      "Faro retains a quarterly review with every client. We bring data, you bring questions. Iterations happen on a small fixed retainer or as scoped follow-up sprints. We do not sell maintenance contracts that expire if you do not use the hours.",
+      "Faro holds a quarterly review with every client to go through the figures and any questions. Further changes are made on a small fixed retainer or as separately scoped pieces of work. We do not sell blocks of maintenance hours that lapse if unused.",
   },
 ];
 
@@ -57,7 +57,7 @@ const processJsonLd = {
   "@context": "https://schema.org",
   "@type": "HowTo",
   name: "How Faro Creative runs a project",
-  description: "Five-step process from kickoff to ongoing partnership.",
+  description: "Five stages, from the first working session to support after launch.",
   step: STEPS.map((s, i) => ({
     "@type": "HowToStep",
     position: i + 1,
@@ -74,27 +74,23 @@ export default function ProcessPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(processJsonLd) }}
       />
       <article className="max-w-4xl mx-auto px-6 md:px-10 py-20 md:py-28">
-        <p className="type-eyebrow mb-6">Process</p>
         <h1 className="type-display text-[clamp(2.4rem,6vw,5rem)] leading-[0.95] mb-8">
-          Five steps. No surprises.
+          How a project runs
         </h1>
         <p className="text-xl md:text-2xl text-foreground/80 leading-relaxed mb-20 max-w-2xl">
-          Faro projects move through the same five stages. Each one has a
-          deliverable you can sign off, a budget that does not change, and a
-          person you can call.
+          Every Faro project follows the same five stages. Each stage ends
+          with something you can approve, the fee is agreed at the start, and
+          you deal with the same person throughout.
         </p>
 
         <ol className="space-y-16">
-          {STEPS.map((step, i) => (
+          {STEPS.map((step) => (
             <li key={step.name} className="grid md:grid-cols-12 gap-6">
               <div className="md:col-span-3">
-                <p className="type-display text-sm text-accent mb-2">
-                  0{i + 1}
-                </p>
                 <h2 className="type-display text-3xl md:text-4xl text-foreground">
                   {step.name}
                 </h2>
-                <p className="text-foreground/60 text-xs tracking-wider uppercase mt-3">
+                <p className="text-foreground/60 text-sm mt-3">
                   {step.duration}
                 </p>
               </div>
@@ -111,12 +107,12 @@ export default function ProcessPage() {
         </ol>
 
         <div className="mt-24 pt-12 border-t border-foreground/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <p className="text-foreground/70">Ready to start at step one?</p>
+          <p className="text-foreground/70">If you have a project in mind, we would be glad to hear about it.</p>
           <Link
             href="/contact"
-            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold tracking-wider uppercase hover:bg-accent-light transition-colors"
+            className="bg-accent text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-accent-light transition-colors"
           >
-            Talk to Faro
+            Get in touch
           </Link>
         </div>
       </article>

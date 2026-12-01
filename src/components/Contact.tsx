@@ -99,8 +99,8 @@ export default function Contact() {
             </h2>
 
             <p className="letter-line text-foreground/80 text-base md:text-lg leading-relaxed mb-6 md:mb-10">
-              Full brief or napkin sketch. It doesn&apos;t matter where you are
-              in the process. No commitment, no sales pitch.
+              A full brief, a rough outline or an early idea are all welcome.
+              We will reply personally, and there is no obligation.
             </p>
 
             <div className="letter-line flex flex-col gap-3 text-foreground/70 text-sm">
@@ -139,19 +139,19 @@ export default function Contact() {
               <div className="letter-line pt-4">
                 <p className="text-foreground text-xl font-semibold">Sent.</p>
                 <p className="text-foreground/70 text-base mt-3">
-                  We&apos;ll be in touch shortly.
+                  Thank you. We will reply within two working days.
                 </p>
                 <button
                   onClick={() => setStatus("idle")}
-                  className="mt-8 text-accent text-sm tracking-wider uppercase hover:text-accent-light transition-colors"
+                  className="mt-8 text-accent text-sm hover:text-accent-light transition-colors"
                 >
-                  Write another &rarr;
+                  Send another message
                 </button>
               </div>
             ) : (
               <form onSubmit={handleSubmit} data-lenis-prevent className="space-y-7">
                 <div className="letter-line">
-                  <label htmlFor="c-name" className="text-foreground/70 text-xs tracking-wider uppercase block mb-2">
+                  <label htmlFor="c-name" className="text-foreground/70 text-xs block mb-2">
                     Name
                   </label>
                   <input
@@ -165,7 +165,7 @@ export default function Contact() {
                 </div>
 
                 <div className="letter-line">
-                  <label htmlFor="c-email" className="text-foreground/70 text-xs tracking-wider uppercase block mb-2">
+                  <label htmlFor="c-email" className="text-foreground/70 text-xs block mb-2">
                     Email
                   </label>
                   <input
@@ -179,7 +179,7 @@ export default function Contact() {
                 </div>
 
                 <div className="letter-line">
-                  <label htmlFor="c-message" className="text-foreground/70 text-xs tracking-wider uppercase block mb-2">
+                  <label htmlFor="c-message" className="text-foreground/70 text-xs block mb-2">
                     Your project
                   </label>
                   <textarea
@@ -196,13 +196,13 @@ export default function Contact() {
                   <button
                     type="submit"
                     disabled={status === "sending"}
-                    className="bg-accent text-white px-8 py-3 rounded-full text-sm font-semibold tracking-wider uppercase hover:bg-accent-light transition-colors disabled:opacity-40"
+                    className="bg-accent text-white px-8 py-3 rounded-full text-sm font-semibold hover:bg-accent-light transition-colors disabled:opacity-40"
                   >
                     {status === "sending" ? "Sending..." : "Send message"}
                   </button>
                   {status === "error" && (
                     <p className="text-red-500 text-sm mt-3">
-                      Something went wrong. Try again or email us directly.
+                      The message could not be sent. Please try again, or email hello@faro.is.
                     </p>
                   )}
                 </div>
@@ -232,7 +232,7 @@ export default function Contact() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="text-foreground/70 hover:text-accent tracking-wider uppercase font-medium transition-colors"
+                className="text-foreground/70 hover:text-accent font-medium transition-colors"
               >
                 {l.label}
               </Link>

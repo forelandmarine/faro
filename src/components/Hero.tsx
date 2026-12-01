@@ -139,7 +139,7 @@ export default function Hero() {
           <a
             href="#work"
             onClick={(e) => handleClick(e, "#work")}
-            className="text-xs font-medium tracking-[0.1em] uppercase text-white hover:text-accent transition-colors border-b border-white/30 pb-0.5 hover:border-accent"
+            className="text-xs font-medium text-white hover:text-accent transition-colors border-b border-white/30 pb-0.5 hover:border-accent"
           >
             View work
           </a>
@@ -147,7 +147,7 @@ export default function Hero() {
           <a
             href="#contact"
             onClick={(e) => handleClick(e, "#contact")}
-            className="text-xs font-medium tracking-[0.1em] uppercase text-white hover:text-accent transition-colors"
+            className="text-xs font-medium text-white hover:text-accent transition-colors"
           >
             Get in touch
           </a>
@@ -155,7 +155,7 @@ export default function Hero() {
       </div>
 
       {/* Scroll affordance — horizontal arrow, fades on scroll */}
-      <div className="scroll-hint absolute bottom-10 right-10 z-10 hidden md:flex items-center gap-2 text-white/40 text-xs tracking-widest uppercase">
+      <div className="scroll-hint absolute bottom-10 right-10 z-10 hidden md:flex items-center gap-2 text-white/40 text-xs">
         <span>Scroll</span>
         <svg width="20" height="8" viewBox="0 0 20 8" fill="none">
           <path d="M0 4h16M13 1l3 3-3 3" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"/>

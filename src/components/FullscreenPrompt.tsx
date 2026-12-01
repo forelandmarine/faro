@@ -75,7 +75,7 @@ export default function FullscreenPrompt() {
     <div className="fixed bottom-3 right-3 z-[999] flex items-center gap-2">
       <button
         onClick={enter}
-        className="bg-foreground/85 backdrop-blur-md text-white text-[11px] font-medium tracking-wider uppercase px-3 py-2 rounded-full flex items-center gap-2 shadow-lg active:scale-95 transition-transform"
+        className="bg-foreground/85 backdrop-blur-md text-white text-[11px] font-medium px-3 py-2 rounded-full flex items-center gap-2 shadow-lg active:scale-95 transition-transform"
         aria-label="Enter immersive view"
       >
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

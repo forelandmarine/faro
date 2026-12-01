@@ -10,11 +10,11 @@ import { PanelLink } from "./PanelLink";
 gsap.registerPlugin(ScrollTrigger);
 
 const steps = [
-  { name: "Listen", brief: "Before we draw anything, we learn everything." },
-  { name: "Design", brief: "You see the real thing before we write a line of code." },
-  { name: "Build", brief: "Performance-first. Every interaction intentional." },
-  { name: "Launch", brief: "Hosting, domain, analytics. Sorted." },
-  { name: "Grow", brief: "The site is live. The relationship isn't over." },
+  { name: "Listen", brief: "A working session to agree what the site must do." },
+  { name: "Design", brief: "The design is agreed before production code begins." },
+  { name: "Build", brief: "Built for speed, with no unnecessary scripts." },
+  { name: "Launch", brief: "Hosting, domain and analytics are set up for you." },
+  { name: "Grow", brief: "A quarterly review once the site is live." },
 ];
 
 export default function Process() {
@@ -82,9 +82,9 @@ export default function Process() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_60%_30%,rgba(77,134,156,0.06),transparent_70%)] pointer-events-none" />
 
       <div className="w-full max-w-6xl mx-auto relative z-10">
-        <p className="text-foreground/80 text-xs md:text-sm tracking-widest uppercase mb-8 md:mb-20">
-          The voyage
-        </p>
+        <h2 className="type-heading-lg text-2xl md:text-3xl text-foreground mb-8 md:mb-20">
+          How a project runs
+        </h2>
 
         {/* Desktop: SVG path diagram */}
         <div className="process-diagram hidden md:block relative w-full" style={{ height: "clamp(160px, 30vh, 400px)" }}>
@@ -107,9 +107,7 @@ export default function Process() {
           {steps.map((step, i) => (
             <div key={step.name} className="port-label relative flex items-start gap-5 pb-7 last:pb-0">
               <div className="flex flex-col items-center shrink-0">
-                <span className="port-stop relative grid place-items-center w-9 h-9 rounded-full bg-accent/10 text-accent type-display text-xs">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
+                <span className="port-stop mt-2 w-3 h-3 rounded-full bg-accent" />
                 {i < steps.length - 1 && (
                   <span className="w-px flex-1 min-h-[2.25rem] bg-gradient-to-b from-accent/40 to-accent/0 mt-2" />
                 )}
@@ -126,7 +124,7 @@ export default function Process() {
           ))}
         </div>
 
-        <PanelLink href="/process">How we run a project</PanelLink>
+        <PanelLink href="/process">The process in full</PanelLink>
       </div>
     </section>
   );

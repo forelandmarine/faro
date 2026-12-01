@@ -68,30 +68,27 @@ export default function About() {
       <div className="max-w-6xl mx-auto relative z-10 w-full flex flex-col md:flex-row items-start gap-10 md:gap-12 lg:gap-20">
         {/* Text */}
         <div className="max-w-lg flex-1">
-          <div className="about-reveal flex items-center gap-3 mb-6 md:mb-8">
+          <div className="about-reveal mb-6 md:mb-8">
             <Lighthouse size={20} color="#4A8C86" />
-            <span className="text-foreground/70 text-xs tracking-widest uppercase">
-              About Faro
-            </span>
           </div>
 
           <div className="about-reveal">
             <p className="text-xl md:text-2xl leading-snug md:leading-relaxed text-foreground/90 font-medium">
-              Faro is a creative studio for businesses that refuse to blend in.
+              Faro is a small design and development studio. We design and build websites and brand identities.
             </p>
           </div>
 
           <div className="about-reveal mt-5 md:mt-6 space-y-4 text-foreground/80 text-base leading-relaxed">
             <p>
-              We got here by building our own projects first. Superyacht
-              consultancies, wellness brands, hospitality ventures. We learned
-              that the best work happens when the people designing your site
-              genuinely care how it turns out.
+              The studio began with its own projects: a superyacht
+              consultancy, a pilates studio in Palma and an annual publication
+              for first-time yacht owners. Each was designed, written and built
+              in-house, and the same approach is now offered to clients.
             </p>
             <p>
-              No agency bloat. No account managers. No fifty-page decks that
-              nobody reads. Just sharp design, clean code, and a direct line to
-              the people doing the work.
+              There are no account managers. You deal directly with the person
+              who designs the work and writes the code, from the first
+              conversation to launch.
             </p>
           </div>
 
@@ -103,7 +100,7 @@ export default function About() {
             </div>
           </div>
 
-          <PanelLink href="/about">More about the studio</PanelLink>
+          <PanelLink href="/about">About the studio</PanelLink>
         </div>
 
         {/* Animated code block — section signature, shown on all sizes */}

@@ -6,11 +6,11 @@ import { LegalDoc, LegalSection } from "@/components/LegalDoc";
 const UPDATED = "August 2026";
 
 export const metadata: Metadata = {
-  title: "Privacy · Faro Creative",
+  title: "Privacy | Faro Creative",
   description:
     "How Faro Creative handles the small amount of personal data it collects: contact enquiries, hosting, and cookieless analytics.",
   openGraph: {
-    title: "Privacy · Faro Creative",
+    title: "Privacy | Faro Creative",
     description:
       "How Faro Creative handles the small amount of personal data it collects.",
     url: "/privacy",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <PageShell>
-      <LegalDoc title="Privacy" eyebrow="Legal" updated={UPDATED}>
+      <LegalDoc title="Privacy" updated={UPDATED}>
         <p>
           Faro Creative is a founder-led design and development studio based in
           the United Kingdom and Mallorca. This page explains what personal data

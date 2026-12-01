@@ -323,7 +323,7 @@ function Th({
   return (
     <th
       scope="col"
-      className={`py-2.5 pr-4 text-[10px] tracking-[0.14em] uppercase font-semibold text-foreground/50 ${
+      className={`py-2.5 pr-4 text-xs font-semibold text-foreground/60 ${
         align === "right" ? "text-right pr-0 pl-4" : ""
       }`}
     >

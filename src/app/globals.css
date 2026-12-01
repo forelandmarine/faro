@@ -57,13 +57,14 @@ body {
   letter-spacing: -0.02em;
 }
 
-/* Eyebrow: Inter 500, uppercase, tracked */
+/* Small heading: sentence case, used for sub-headings inside documents and
+   for figure captions. Not an eyebrow: nothing in this style sits above a
+   heading. */
 .type-eyebrow {
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-foreground);
 }
 
 /* Heading: semibold, tight tracking — project names, card titles */
@@ -690,8 +691,6 @@ html.lenis, html.lenis body {
   color: var(--color-background);
   padding: 0.6rem 1rem;
   font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   border-radius: 0 0 0.375rem 0.375rem;
   transition: top 120ms ease-out;
 }

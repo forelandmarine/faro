@@ -46,7 +46,7 @@ function SiteFooter() {
         </div>
 
         <div className="md:col-span-3">
-          <h3 className="text-background/50 text-xs tracking-wider uppercase mb-4">
+          <h3 className="text-background/50 text-xs mb-4">
             Studio
           </h3>
           <ul className="space-y-2 text-sm text-background/80">
@@ -61,7 +61,7 @@ function SiteFooter() {
         </div>
 
         <div className="md:col-span-4">
-          <h3 className="text-background/50 text-xs tracking-wider uppercase mb-4">
+          <h3 className="text-background/50 text-xs mb-4">
             Related properties
           </h3>
           <ul className="space-y-3 text-sm text-background/80">

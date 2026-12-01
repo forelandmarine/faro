@@ -49,11 +49,6 @@ export default function Testimonials() {
       ref={sectionRef}
       className="panel relative flex items-center md:items-start justify-center px-5 md:px-16 lg:px-24 py-12 md:py-0 md:pt-[10vh] overflow-hidden"
     >
-      {/*
-        No cards. No grid. No numbers. No statistics.
-        One statement. The viewport is the canvas.
-        The typography IS the design.
-      */}
       <div className="max-w-6xl mx-auto text-center relative z-10">
         <SplitText
           as="h2"
@@ -64,11 +59,11 @@ export default function Testimonials() {
           stagger={0.06}
           duration={0.8}
         >
-          Great brands aren&apos;t decorated. They&apos;re built with intention.
+          A brand is built from decisions, not decoration.
         </SplitText>
 
         <p className="conviction-sub text-foreground/70 text-base md:text-xl mt-8 md:mt-14 max-w-md md:max-w-lg mx-auto leading-relaxed">
-          We design work that resonates. Great brands are made to be remembered.
+          Every choice of type, colour and wording is made for a reason, and the reason is written down.
         </p>
       </div>
 

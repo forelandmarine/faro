@@ -53,12 +53,12 @@ export function SiteNav({
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
           aria-controls="site-nav-menu"
-          className="sm:hidden text-xs font-medium tracking-wider uppercase text-foreground/70 hover:text-foreground transition-colors py-2 -mr-2 pr-2"
+          className="sm:hidden text-xs font-medium text-foreground/70 hover:text-foreground transition-colors py-2 -mr-2 pr-2"
         >
           {open ? "Close" : "Menu"}
         </button>
 
-        <nav className="hidden sm:flex items-center gap-5 md:gap-8 text-xs font-medium tracking-wider uppercase">
+        <nav className="hidden sm:flex items-center gap-5 md:gap-8 text-xs font-medium">
           {items.map((n) => (
             <Link
               key={n.href}
@@ -87,7 +87,7 @@ export function SiteNav({
                 <Link
                   href={n.href}
                   aria-current={isCurrent(n.href) ? "page" : undefined}
-                  className={`block py-3 text-sm tracking-wider uppercase border-b border-foreground/10 last:border-0 transition-colors ${
+                  className={`block py-3 text-sm border-b border-foreground/10 last:border-0 transition-colors ${
                     isCurrent(n.href)
                       ? "text-accent"
                       : "text-foreground/75 hover:text-foreground"

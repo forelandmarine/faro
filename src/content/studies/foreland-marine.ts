@@ -284,7 +284,7 @@ export const forelandMarineStudy: StudyDoc = {
           kind: "prose",
           paragraphs: [
             "The palette is four blues and white. Three of them are grounds, running from the deepest navy in the footer up through the page background to the chart blue used for cards and raised surfaces, so depth is built from the palette rather than from shadows. Ocean is the only accent and is reserved for interactive elements.",
-            "The rule that does most of the work is that body copy is set in muted blue rather than grey or white. White is held back for headings and emphasis. Because text and background are drawn from the same family of colour, the pages hold together even where the density of information is high.",
+            "The most important rule is that body copy is set in muted blue rather than grey or white. White is held back for headings and emphasis. Because text and background are drawn from the same family of colour, the pages hold together even where the density of information is high.",
           ],
         },
         {
@@ -486,7 +486,7 @@ export const forelandMarineStudy: StudyDoc = {
         {
           kind: "prose",
           paragraphs: [
-            "The mobile menu is rendered outside the header element rather than inside it. That is not a stylistic choice: an element with a backdrop blur establishes a containing block, and a fixed overlay nested inside it is positioned against the header rather than the viewport. Moving the overlay out of the header is the fix.",
+            "The mobile menu is rendered outside the header element rather than inside it. This is for a technical reason: an element with a backdrop blur establishes a containing block, and a fixed overlay nested inside it is positioned against the header rather than the viewport. Moving the overlay out of the header is the fix.",
             "There is no icon library. Icons are inline SVG at a 1.5 to 1.8 pixel stroke with round caps and joins, sized between 16 and 22 pixels, and coloured with currentColor so they inherit from the text they sit beside.",
           ],
         },
@@ -532,7 +532,7 @@ export const forelandMarineStudy: StudyDoc = {
               measures: [
                 { label: "Hero opacity", value: "40 to 50%" },
                 { label: "General opacity", value: "15 to 45%" },
-                { label: "Gradient", value: "bg0/45 → bg0/25 → bg0" },
+                { label: "Gradient", value: "bg0/45, then bg0/25, then solid bg0" },
                 { label: "Saturation", value: "1.15 on heroes" },
                 { label: "Parallax overflow", value: "scale 1.10" },
               ],

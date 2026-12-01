@@ -5,11 +5,11 @@ import { PageShell } from "@/components/PageShell";
 import { CASE_STUDIES } from "@/content/work";
 
 export const metadata: Metadata = {
-  title: "Work · Faro Creative",
+  title: "Work | Faro Creative",
   description:
     "Selected work from Faro Creative: superyacht consultancy, wellness studio, editorial publication, carpentry and building firm, superyacht agency.",
   openGraph: {
-    title: "Work · Faro Creative",
+    title: "Work | Faro Creative",
     description:
       "Selected work from Faro Creative: superyacht consultancy, wellness studio, editorial publication, carpentry and building firm, superyacht agency.",
     url: "/work",
@@ -21,14 +21,13 @@ export default function WorkIndexPage() {
   return (
     <PageShell>
       <article className="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-28">
-        <p className="type-eyebrow mb-6">Work</p>
         <h1 className="type-display text-[clamp(2.4rem,6vw,5rem)] leading-[0.95] mb-8 max-w-3xl">
-          A small portfolio of work we are happy to put our name to.
+          Work
         </h1>
         <p className="type-body max-w-2xl mb-20">
-          Faro takes a small number of projects each year. Each one is shipped by
-          the person who designed it. The list below is everything we have
-          launched. It will grow slowly.
+          Faro takes on a small number of projects each year, and each one is
+          built by the person who designed it. Every project the studio has
+          launched is listed below.
         </p>
 
         <ul className="space-y-20 md:space-y-28">
@@ -49,8 +48,7 @@ export default function WorkIndexPage() {
                   />
                 </Link>
                 <div className="md:col-span-5">
-                  <p className="type-eyebrow mb-3">{cs.category}</p>
-                  <h2 className="type-heading-lg text-2xl md:text-3xl mb-4">
+                  <h2 className="type-heading-lg text-2xl md:text-3xl mb-2">
                     <Link
                       href={`/work/${cs.slug}`}
                       className="hover:text-accent transition-colors"
@@ -58,23 +56,22 @@ export default function WorkIndexPage() {
                       {cs.name}
                     </Link>
                   </h2>
+                  <p className="text-sm text-foreground/60 mb-4">{cs.category}</p>
                   <p className="type-body text-base">{cs.tagline}</p>
 
                   {/* Two ways in: the narrative, or the measured briefing. */}
                   <div className="mt-6 flex flex-col gap-3">
                     <Link
                       href={`/work/${cs.slug}`}
-                      className="self-start text-accent text-xs font-semibold tracking-wider uppercase border-b border-accent/40 pb-0.5 hover:border-accent transition-colors"
+                      className="self-start text-accent text-xs font-semibold border-b border-accent/40 pb-0.5 hover:border-accent transition-colors"
                     >
                       Read the case study
-                      <span className="inline-block ml-1">&#8599;</span>
                     </Link>
                     <Link
                       href={`/work/${cs.slug}/study`}
-                      className="self-start text-foreground/60 text-xs font-semibold tracking-wider uppercase border-b border-foreground/20 pb-0.5 hover:text-accent hover:border-accent transition-colors"
+                      className="self-start text-foreground/60 text-xs font-semibold border-b border-foreground/20 pb-0.5 hover:text-accent hover:border-accent transition-colors"
                     >
                       Design and build notes
-                      <span className="inline-block ml-1">&#8599;</span>
                     </Link>
                   </div>
                 </div>

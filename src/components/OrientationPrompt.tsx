@@ -64,7 +64,7 @@ export default function OrientationPrompt() {
 
         <div className="flex-1 min-w-0">
           <p className="text-foreground text-xs font-medium">
-            Rotate for the best experience
+            Turn your device to landscape to view this page
           </p>
         </div>
 

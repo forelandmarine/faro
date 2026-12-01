@@ -26,14 +26,14 @@ export const viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "Faro Creative · Founder-led design and development studio",
+    default: "Faro Creative | Founder-led design and development studio",
     template: "%s",
   },
   description: ENTITY_SHORT,
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Faro Creative · Founder-led design and development studio",
+    title: "Faro Creative | Founder-led design and development studio",
     description: ENTITY_SHORT,
     url: SITE_URL,
     siteName: "Faro Creative",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Faro Creative · Founder-led design and development studio",
+    title: "Faro Creative | Founder-led design and development studio",
     description: ENTITY_SHORT,
   },
   icons: {

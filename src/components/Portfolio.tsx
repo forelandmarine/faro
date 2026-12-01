@@ -143,20 +143,12 @@ function ProjectPanel({
     return () => ctx.revert();
   }, [scrollTween, isHorizontal, index]);
 
-  const number = String(index + 1).padStart(2, "0");
-
   return (
     <section
       id={index === 0 ? "work" : undefined}
       ref={panelRef}
       className="panel relative flex flex-col items-center md:justify-center md:-translate-y-[17vh] px-4 md:px-20 lg:px-28"
     >
-      {/* Portrait: project number + name as eyebrow above mockup */}
-      <div className={`project-caption-${index} md:hidden w-full max-w-md flex items-baseline gap-3 mb-3 text-foreground/70`}>
-        <span className="type-display text-sm tracking-[0.18em]">{number}</span>
-        <span className="h-px flex-1 bg-foreground/15" />
-        <span className="text-xs tracking-[0.15em] uppercase">{project.category}</span>
-      </div>
 
       {/* Device container. iPad chrome on desktop. Clean rounded panel on portrait. */}
       <div className="w-full max-w-md md:max-w-[40vw] sm:max-w-[55vw]" style={{ perspective: "1200px" }}>
@@ -200,7 +192,7 @@ function ProjectPanel({
         <div className="flex items-center gap-4 md:gap-6 shrink-0">
           <Link
             href={`/work/${project.slug}`}
-            className="text-accent text-[11px] md:text-xs font-semibold tracking-wider uppercase hover:text-accent-light transition-colors whitespace-nowrap"
+            className="text-accent text-[11px] md:text-xs font-semibold hover:text-accent-light transition-colors whitespace-nowrap"
           >
             Case study
           </Link>
@@ -209,7 +201,7 @@ function ProjectPanel({
           {isLast && (
             <Link
               href="/work"
-              className="text-foreground/60 text-[11px] md:text-xs font-semibold tracking-wider uppercase hover:text-foreground transition-colors whitespace-nowrap hidden md:inline"
+              className="text-foreground/60 text-[11px] md:text-xs font-semibold hover:text-foreground transition-colors whitespace-nowrap hidden md:inline"
             >
               All work
             </Link>
@@ -218,10 +210,9 @@ function ProjectPanel({
             href={`https://${project.url}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-foreground/60 text-[11px] md:text-xs font-semibold tracking-wider uppercase hover:text-foreground transition-colors whitespace-nowrap hidden md:inline-flex items-center"
+            className="text-foreground/60 text-[11px] md:text-xs font-semibold hover:text-foreground transition-colors whitespace-nowrap hidden md:inline-flex items-center"
           >
             Visit
-            <span className="inline-block ml-1">&#8599;</span>
           </a>
         </div>
       </div>

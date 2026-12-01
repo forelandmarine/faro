@@ -54,14 +54,9 @@ export default function Services() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_50%,rgba(77,134,156,0.08),transparent_70%)] pointer-events-none" />
 
       <div className="max-w-5xl mx-auto w-full relative z-10">
-        {/*
-          No eyebrow. No numbered list. No cards.
-          The capabilities read as prose — a declaration, not a menu.
-          Service names are typographic events: large, accented, breaking the flow.
-        */}
         <div className="space-y-5 md:space-y-8">
           <p className="manifesto-line text-base md:text-xl leading-relaxed text-foreground">
-            We work end to end.
+            We take projects from the first brief to launch.
           </p>
 
           <h2 className="manifesto-line type-display text-[clamp(3.2rem,12vw,5rem)] md:text-[clamp(1.8rem,6vw,5rem)] text-accent leading-[0.95]">
@@ -69,19 +64,19 @@ export default function Services() {
           </h2>
 
           <p className="manifesto-line text-base md:text-xl leading-relaxed text-foreground/80 max-w-2xl">
-            that load fast, convert well, and make your competitors quietly
-            redesign theirs. Strategy, design, and code. No handoffs,
-            no telephone game.
+            designed and built in-house, from structure and copy direction to
+            the finished code. They load quickly, read clearly and are
+            straightforward to maintain.
           </p>
 
           <h2 className="manifesto-line type-display text-[clamp(2.6rem,10vw,4rem)] md:text-[clamp(1.5rem,5vw,4rem)] text-foreground leading-[0.95]">
-            Brand Identity
+            Brand identity
           </h2>
 
           <p className="manifesto-line text-base md:text-xl leading-relaxed text-foreground/80 max-w-2xl">
-            Logo, typography, colour, tone of voice. The full system,
-            built to scale from favicon to billboard. Guidelines you will
-            actually open twice.
+            The mark, typography, colour and tone of voice, drawn as one system
+            that holds from a favicon to signage, with guidelines written to be
+            used.
           </p>
 
           <div className="manifesto-line flex flex-wrap gap-x-3 md:gap-x-8 gap-y-1 pt-6 md:pt-4">
@@ -94,7 +89,7 @@ export default function Services() {
             <span className="type-display text-[clamp(1.1rem,5vw,2rem)] md:text-[clamp(0.9rem,2.5vw,2rem)] text-accent/70">Editorial</span>
           </div>
 
-          <PanelLink href="/services">All services</PanelLink>
+          <PanelLink href="/services">Services</PanelLink>
         </div>
       </div>
 
